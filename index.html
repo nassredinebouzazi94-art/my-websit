@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عالم السيارات والألعاب</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#000;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    text-align:center;
+    padding:10px;
+    background:#222;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+.hero{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.section{
+    padding:20px;
+}
+
+.card{
+    background:#1f1f1f;
+    margin:15px;
+    padding:20px;
+    border-radius:12px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#counter{
+    font-size:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚗 عالم السيارات والألعاب 🎮</h1>
+    <p>أفضل السيارات وأشهر الألعاب في مكان واحد</p>
+</header>
+
+<nav>
+    <a href="#cars">السيارات</a>
+    <a href="#games">الألعاب</a>
+</nav>
+
+<div class="hero">
+    <h2>مرحباً بك</h2>
+    <p>استكشف السيارات والألعاب المفضلة لديك</p>
+</div>
+
+<div class="section" id="cars">
+    <h2>🚘 قسم السيارات</h2>
+
+    <div class="card">
+        <h3>BMW M4</h3>
+        <p>سيارة رياضية قوية وعصرية.</p>
+    </div>
+
+    <div class="card">
+        <h3>Nissan GT-R</h3>
+        <p>واحدة من أشهر سيارات السباق.</p>
+    </div>
+
+    <div class="card">
+        <h3>Lamborghini Aventador</h3>
+        <p>تصميم خارق وسرعة مذهلة.</p>
+    </div>
+</div>
+
+<div class="section" id="games">
+    <h2>🎮 قسم الألعاب</h2>
+
+    <div class="card">
+        <h3>Minecraft</h3>
+        <p>ابنِ عالمك الخاص واستكشفه.</p>
+    </div>
+
+    <div class="card">
+        <h3>Forza Horizon</h3>
+        <p>من أفضل ألعاب سباقات السيارات.</p>
+    </div>
+
+    <div class="card">
+        <h3>Rocket League</h3>
+        <p>كرة قدم بالسيارات!</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>🔥 عداد الزوار (تجريبي)</h2>
+    <div id="counter">0</div>
+    <button onclick="addVisit()">زيارة</button>
+</div>
+
+<script>
+let visits = 0;
+
+function addVisit(){
+    visits++;
+    document.getElementById("counter").innerText = visits;
+}
+</script>
+
+</body>
+  </html>
